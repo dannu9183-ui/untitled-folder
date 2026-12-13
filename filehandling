@@ -1,0 +1,44 @@
+#project -CRUD operatrion
+
+from pathlib import path
+def readfileandfolder():
+    P = path('')
+    items = list(p.rglob('*'))
+    for index,file in enumerate(items):
+        print(f'{index} - {file}')
+
+def create_file():
+    readfileandfolder()
+    file_name = input('enter name of your file:')
+    p = path(file_name)
+    if p.exist():
+        print('FILE ALREADY EXIST')
+    else:
+        with open('file_name, 'w')as file:
+            content = input('enter your file content: ')
+            file.write(Content)
+            print('FILE ADDED')
+
+
+
+
+def read_file():
+    readfileandfolder()
+    file_name = input('enter name of your file: ')
+    p
+    
+    pass
+
+
+
+
+
+
+print("press 1 for creating a file")
+print("press 2 for reading a file")
+print("press 3 for updating a file")
+print("press 4 for deleting a file")
+
+
+
+option = int(input('enter your choice') 
